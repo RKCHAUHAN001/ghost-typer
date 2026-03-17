@@ -4,7 +4,7 @@
 
 Perfect for coding demonstrations, tutorials, or simply enjoying the satisfying flow of code reappearing before your eyes.
 
-![alt text](https://github.com/RKCHAUHAN001/marker-pen/blob/master/Marker.gif?raw=true)
+![alt text](https://github.com/RKCHAUHAN001/ghost-typer/blob/main/Ghost_Typer.gif?raw=true)
 
 
 ---
@@ -58,10 +58,6 @@ You can fine-tune the "typing" experience in your VS Code settings:
 
 *   Visual Studio Code v1.75.0 or higher.
 
-## 🤝 Contributing
-
-Found a bug or have a feature request? Feel free to open an issue or submit a pull request on the [GitHub repository](https://github.com/your-username/ghost-typer).
-
 ## 📄 License
 
 This extension is licensed under the [MIT License](LICENSE).
@@ -70,13 +66,13 @@ This extension is licensed under the [MIT License](LICENSE).
 
 🙌 Contributing & Support
 ==============================
-* Found a bug or have a feature request? Please open an issue on our [GitHub Repository](https://github.com/RKCHAUHAN001/marker-pen/issues).
+* Found a bug or have a feature request? Please open an issue on our [GitHub Repository](https://github.com/RKCHAUHAN001/ghost-typer/issues).
 Enjoying Marker Pen? Consider leaving a ⭐ on the Marketplace!
 
 ### Connect with me
 =====================
 - **LinkedIn**: [Rakesh Chauhan](https://www.linkedin.com/in/rakesh-chauhan-215065364/) - Professional updates
-- **Instagram**: [mr.rkchauhan](https://www.instagram.com/mr.rkchauhan/) - Source code & issues
+- **Instagram**: [mr.rkchauhan](https://www.instagram.com/mr.rkchauhan/) - Follow and Contact us.
 - **YouTube**: [Parivartya Programming](https://www.youtube.com/channel/UCj7XiHMAQPYD0o7_X0tjy_A) - Video tutorials
 - **Website**: [Parivartya Corporation](https://parivartya.in) - Also visit the site
 
