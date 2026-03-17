@@ -1,0 +1,72 @@
+{
+  "name": "ghost-typer",
+  "displayName": "Ghost Typer",
+  "description": " Retypes deleted code.",
+  "version": "0.0.1",
+  "publisher": "Parivartya",
+  "author": {
+    "name": "Parivartya Coarporation",
+    "email": "parivartyacorporation@gmail.com",
+    "url": "https://parivartya.in"
+  },
+  "icon": "",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RKCHAUHAN001/marker-pen"
+  },
+  "keywords": [
+    "code Re-Writer",
+    "Ghost Typer",
+    "Code Typer",
+    "Code Writer",
+    "Typer"
+  ],
+
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Other",
+    "Formatters"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "ghost-type.restore",
+        "title": "Ghost Type: Restore Last Deletion"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "ghost-type.restore",
+        "key": "alt+z",
+        "when": "editorTextFocus"
+      }
+    ],
+    "configuration": {
+      "title": "Ghost Type",
+      "properties": {
+        "ghostType.typingSpeed": {
+          "type": "integer",
+          "default": 50,
+          "description": "Typing speed in milliseconds (lower is faster)."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.110.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "eslint": "^9.39.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
